@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">SportsPractica</string>
+    <string name="desc_imagen_portada">Imagen del evento deportivo</string>
+    <string name="desc_favorito">Botón para guardar en favoritos</string>
+    <string name="cd_sport_element_image">Imagen del elemento deportivo</string>
+</resources>

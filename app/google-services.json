@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "375296502856",
+    "project_id": "sports-practicat",
+    "storage_bucket": "sports-practicat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375296502856:android:79ff280545dbee9298fc7d",
+        "android_client_info": {
+          "package_name": "itc.svja.sportspractica"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnjupcnbrHf4r8R3FeW7a1mopzxmrYz7w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
